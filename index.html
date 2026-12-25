@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Stark Industries | Clean Energy, Aerospace & Advanced Technology</title>
-  <meta name="description" content="Stark Industries is a global technology leader in zero-emission Arc Reactor energy, advanced aerospace propulsion, artificial intelligence, and nanotechnology." />
-  <meta name="theme-color" content="#0b1220" />
+  <title>Stark Industries — Clean Energy, Aerospace &amp; Advanced Technology</title>
+  <meta name="description" content="Stark Industries is a global engineering leader in zero-emission Arc Reactor energy, hypersonic aerospace propulsion, artificial intelligence, and nanotechnology." />
+  <meta name="theme-color" content="#07090f" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="Stark Industries" />
@@ -14,59 +14,76 @@
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:ital,wght@0,500;0,600;0,700;0,800;1,700;1,800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <!-- TOP NAVIGATION -->
+  <!-- NAVIGATION HEADER -->
   <header class="site-header" id="siteHeader">
     <div class="container header-inner">
       <a href="#hero" class="brand-logo" aria-label="Stark Industries Home">
-        <img src="stark_logo.png" alt="Stark Industries" class="brand-logo-img" />
+        <img src="assets/stark_logo.svg" alt="Stark Industries" class="brand-logo-img" width="160" height="46" />
       </a>
 
       <nav class="main-nav" aria-label="Primary Navigation">
         <a href="#energy" class="nav-link">Clean Energy</a>
         <a href="#divisions" class="nav-link">Divisions</a>
         <a href="#vault" class="nav-link">Armor Vault</a>
-        <a href="#terminal" class="nav-link">J.A.R.V.I.S.</a>
-        <a href="#foundation" class="nav-link">Leadership</a>
+        <a href="#assistant" class="nav-link">J.A.R.V.I.S.</a>
+        <a href="#leadership" class="nav-link">Leadership</a>
       </nav>
 
       <div class="header-actions">
-        <button class="icon-btn install-btn" id="installAppBtn" hidden title="Install Stark Industries App">
-          <span>⬇</span>
-          <span class="install-label">Install App</span>
+        <button type="button" class="header-icon-btn" id="installAppBtn" hidden title="Install Stark Industries App" aria-label="Install App">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3v12m0 0l-4-4m4 4l4-4"/><path d="M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"/>
+          </svg>
+          <span class="btn-label-desktop">Install</span>
         </button>
-        <button class="icon-btn sound-toggle" id="soundToggle" title="Toggle J.A.R.V.I.S. Audio" aria-label="Toggle J.A.R.V.I.S. Audio">
-          <span class="sound-icon" id="soundIcon">🔊</span>
-          <span class="sound-label" id="soundLabel">Audio On</span>
+
+        <button type="button" class="header-icon-btn" id="soundToggle" title="Toggle J.A.R.V.I.S. Voice" aria-label="Toggle J.A.R.V.I.S. Voice" aria-pressed="true">
+          <svg id="soundOnIcon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+            <path d="M15.54 8.46a5 5 0 010 7.07"/><path d="M19.07 4.93a10 10 0 010 14.14"/>
+          </svg>
+          <svg id="soundOffIcon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+            <line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/>
+          </svg>
         </button>
-        <a href="#foundation" class="btn btn-primary btn-sm nav-cta">Grants</a>
-        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false">
-          <span class="hamburger-icon" id="hamburgerIcon">☰</span>
+
+        <a href="#leadership" class="btn btn-white btn-sm nav-cta">September Grants</a>
+
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
         </button>
       </div>
     </div>
   </header>
 
-  <!-- MOBILE NAVIGATION DRAWER -->
+  <!-- MOBILE DRAWER -->
   <div class="mobile-drawer" id="mobileNavDrawer" aria-hidden="true">
     <div class="mobile-drawer-panel">
       <div class="mobile-drawer-header">
-        <img src="stark_logo.png" alt="Stark Industries" class="brand-logo-img" />
-        <button class="mobile-close-btn" id="mobileCloseBtn" aria-label="Close menu">✕</button>
+        <img src="assets/stark_logo.svg" alt="Stark Industries" class="brand-logo-img" width="136" height="39" />
+        <button type="button" class="mobile-close-btn" id="mobileCloseBtn" aria-label="Close menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
       </div>
-      <nav class="mobile-drawer-links">
+      <nav class="mobile-drawer-links" aria-label="Mobile Navigation">
         <a href="#energy" class="mobile-nav-link">Clean Energy</a>
-        <a href="#divisions" class="mobile-nav-link">Divisions</a>
-        <a href="#vault" class="mobile-nav-link">Armor Vault</a>
-        <a href="#terminal" class="mobile-nav-link">J.A.R.V.I.S. Interface</a>
-        <a href="#foundation" class="mobile-nav-link">Leadership &amp; Foundation</a>
+        <a href="#divisions" class="mobile-nav-link">Business Divisions</a>
+        <a href="#vault" class="mobile-nav-link">The Armor Vault</a>
+        <a href="#assistant" class="mobile-nav-link">J.A.R.V.I.S. Assistant</a>
+        <a href="#leadership" class="mobile-nav-link">Leadership &amp; Grants</a>
       </nav>
       <div class="mobile-drawer-footer">
-        <button class="btn btn-outline-light btn-full" id="mobileInstallBtn" hidden>Install App</button>
-        <button class="btn btn-primary btn-full" id="mobileGrantBtn">Apply for September Grant</button>
+        <button type="button" class="btn btn-ghost-dark btn-full" id="mobileInstallBtn" hidden>Install App</button>
+        <button type="button" class="btn btn-white btn-full" id="mobileGrantBtn">Submit Grant Proposal</button>
       </div>
     </div>
   </div>
@@ -74,372 +91,392 @@
   <main>
     <!-- HERO SECTION -->
     <section class="hero" id="hero">
-      <div class="hero-bg" role="img" aria-label="Stark Tower Manhattan skyline at night"></div>
-      <div class="hero-scrim"></div>
-
-      <div class="container hero-inner">
-        <div class="hero-content">
-          <div class="hero-eyebrow">Stark Industries Global</div>
-          <h1 class="hero-title">Engineering Clean Energy &amp; Advanced Technology for Tomorrow.</h1>
-          <p class="hero-subtitle">
-            From zero-emission metropolitan Arc Reactors to next-generation aerospace propulsion and artificial intelligence, Stark Industries builds enduring solutions for a changing world.
-          </p>
-          <div class="hero-actions">
-            <a href="#divisions" class="btn btn-primary">Explore Divisions</a>
-            <a href="#vault" class="btn btn-outline-light">View Armor Vault</a>
+      <div class="container hero-top">
+        <div class="hero-copy">
+          <div class="eyebrow eyebrow-dark">
+            <span class="status-dot"></span>
+            Stark Industries Global
+          </div>
+          <h1 class="hero-title">
+            Clean energy. Autonomous flight.<br />
+            <span class="hero-title-muted">Engineered for humanity.</span>
+          </h1>
+          <div class="hero-subrow">
+            <p class="hero-lead">
+              Building zero-emission Arc Reactor infrastructure, precision aerospace propulsion, and resilient artificial intelligence for a safer, sustainable future.
+            </p>
+            <div class="hero-cta-row">
+              <a href="#divisions" class="btn btn-white">
+                <span>Explore Divisions</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+                </svg>
+              </a>
+              <a href="#vault" class="btn btn-ghost-dark">Armor Vault</a>
+            </div>
           </div>
         </div>
       </div>
 
-      <!-- Corporate Key Metrics Bar -->
-      <div class="hero-metrics-bar">
-        <div class="container metrics-grid">
-          <div class="metric-item">
-            <div class="metric-value">4,892 GW</div>
-            <div class="metric-label">Global Clean Arc Output</div>
-          </div>
-          <div class="metric-item">
-            <div class="metric-value">100%</div>
-            <div class="metric-label">Zero-Carbon Energy Grid</div>
-          </div>
-          <div class="metric-item">
-            <div class="metric-value">85+</div>
-            <div class="metric-label">Active Defense Platforms</div>
-          </div>
-          <div class="metric-item">
-            <div class="metric-value">NYSE: STARK</div>
-            <div class="metric-label">$1,428.60 &nbsp;<span class="metric-up">+18.4%</span></div>
-          </div>
+      <!-- Native-Ratio Widescreen Stark Tower Cinema Plate (Zero Stretch / Zero Blur) -->
+      <div class="hero-cinema-wrap">
+        <div class="container">
+          <figure class="hero-cinema-frame">
+            <img src="hero_stark_tower.jpg" alt="Stark Tower Manhattan skyline at night with Iron Man in flight" class="hero-cinema-img" fetchpriority="high" />
+            <div class="hero-cinema-vignette" aria-hidden="true"></div>
+            <figcaption class="hero-cinema-caption">
+              <span>Stark Tower — Manhattan, New York</span>
+              <span class="mono-code">40.7580° N, 73.9855° W</span>
+            </figcaption>
+          </figure>
         </div>
       </div>
-    </section>
 
-    <!-- SECTION 1: CLEAN ENERGY -->
-    <section class="section section-light" id="energy">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow">Clean Energy</span>
-          <h2 class="section-title">The Clean Energy Paradigm</h2>
-          <p class="section-desc">
-            Replacing legacy fossil fuels and nuclear fission with proprietary synthesized-element Arc fusion infrastructure built for municipal and orbital scale.
-          </p>
-        </div>
-
-        <div class="energy-grid">
-          <article class="corp-card">
-            <div class="card-tag">Municipal Infrastructure</div>
-            <h3 class="card-title">Metropolitan Arc Reactors</h3>
-            <p class="card-text">
-              First deployed at Stark Tower in New York, our municipal reactors power entire metropolitan districts independently with reliable, zero-emission energy.
-            </p>
-            <dl class="spec-list">
-              <div class="spec-row">
-                <dt>Fuel Source</dt>
-                <dd>Synthesized Element</dd>
-              </div>
-              <div class="spec-row">
-                <dt>Thermal Efficiency</dt>
-                <dd>99.98%</dd>
-              </div>
-              <div class="spec-row">
-                <dt>Containment</dt>
-                <dd>Passive Magnetic</dd>
-              </div>
-            </dl>
-          </article>
-
-          <article class="corp-card card-featured">
-            <div class="card-tag tag-accent">Compact Fusion</div>
-            <h3 class="card-title">Micro-Arc Power Systems</h3>
-            <p class="card-text">
-              Miniaturized solid-state architecture delivering 3 gigajoules per second in a 76mm footprint — engineered for medical stabilization and mobile propulsion.
-            </p>
-            <dl class="spec-list">
-              <div class="spec-row">
-                <dt>Continuous Output</dt>
-                <dd>3.0 GJ / sec</dd>
-              </div>
-              <div class="spec-row">
-                <dt>Form Factor</dt>
-                <dd>76mm Diameter</dd>
-              </div>
-              <div class="spec-row">
-                <dt>Service Life</dt>
-                <dd>Multi-Decade Core</dd>
-              </div>
-            </dl>
-          </article>
-
-          <article class="corp-card">
-            <div class="card-tag">Off-Grid &amp; Orbital</div>
-            <h3 class="card-title">Orbital Relay Networks</h3>
-            <p class="card-text">
-              Autonomous low-Earth orbit power and telemetry relays delivering continuous energy and low-latency communications across remote regions worldwide.
-            </p>
-            <dl class="spec-list">
-              <div class="spec-row">
-                <dt>Orbit</dt>
-                <dd>LEO / GEO-23</dd>
-              </div>
-              <div class="spec-row">
-                <dt>Response Latency</dt>
-                <dd>0.008 ms</dd>
-              </div>
-              <div class="spec-row">
-                <dt>Management</dt>
-                <dd>J.A.R.V.I.S. Class IV</dd>
-              </div>
-            </dl>
-          </article>
+      <!-- Architectural Metrics Rail -->
+      <div class="hero-rail">
+        <div class="container rail-grid">
+          <div class="rail-stat">
+            <div class="rail-val">4,892 <span class="rail-unit">GW</span></div>
+            <div class="rail-label">Clean Arc Grid Output</div>
+          </div>
+          <div class="rail-stat">
+            <div class="rail-val">100<span class="rail-unit">%</span></div>
+            <div class="rail-label">Zero-Carbon Certification</div>
+          </div>
+          <div class="rail-stat">
+            <div class="rail-val">85<span class="rail-unit">+</span></div>
+            <div class="rail-label">Aerospace &amp; Defense Platforms</div>
+          </div>
+          <div class="rail-stat">
+            <div class="rail-val">NYSE: STARK</div>
+            <div class="rail-label">$1,428.60 &nbsp;<span class="rail-delta">+18.4%</span></div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 2: CORE DIVISIONS -->
-    <section class="section section-muted" id="divisions">
+    <!-- SECTION 1: CLEAN ENERGY (ARCHITECTURAL LIGHT BENTO) -->
+    <section class="section section-white" id="energy">
       <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow">Global Operations</span>
-          <h2 class="section-title">Core Business Divisions</h2>
+        <div class="section-head reveal">
+          <div class="eyebrow">01 / Clean Energy</div>
+          <h2 class="section-title">A new paradigm in zero-emission power.</h2>
           <p class="section-desc">
-            Four specialized engineering divisions advancing clean propulsion, enterprise intelligence, materials science, and restorative medicine.
+            Replacing legacy fossil fuels and nuclear fission with proprietary synthesized-element Arc fusion built for municipal grids, compact medical systems, and orbital infrastructure.
+          </p>
+        </div>
+
+        <div class="energy-bento">
+          <!-- Featured Full-Width Split Bento Card -->
+          <article class="bento-hero reveal">
+            <div class="bento-hero-copy">
+              <span class="pill-tag">Municipal Scale</span>
+              <div class="bento-big-stat">99.98<span>%</span></div>
+              <p class="bento-stat-caption">Continuous thermal conversion efficiency</p>
+              <h3 class="bento-title">Metropolitan Arc Reactors</h3>
+              <p class="bento-text">
+                Proven at Stark Tower in Manhattan, our self-sustaining metropolitan reactors deliver uninterrupted, emission-free electricity to entire urban districts independently off the legacy grid.
+              </p>
+            </div>
+            <div class="bento-hero-specs">
+              <div class="arc-visual-header">
+                <div class="arc-mini-badge">
+                  <span class="arc-pulse-ring"></span>
+                  <span>Arc Reactor Specification</span>
+                </div>
+                <span class="mono-code">MODEL // MK-ARC-M1</span>
+              </div>
+              <dl class="dark-spec-list">
+                <div class="dark-spec-row">
+                  <dt>Fuel Architecture</dt>
+                  <dd>Synthesized Heavy Element</dd>
+                </div>
+                <div class="dark-spec-row">
+                  <dt>Containment</dt>
+                  <dd>Passive Magnetic Field</dd>
+                </div>
+                <div class="dark-spec-row">
+                  <dt>Carbon Footprint</dt>
+                  <dd>0.00 g CO₂ / kWh</dd>
+                </div>
+                <div class="dark-spec-row">
+                  <dt>Operational Uptime</dt>
+                  <dd>99.9994% Verified</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+
+          <!-- Lower Two Editorial Cards -->
+          <article class="bento-card reveal">
+            <div class="bento-card-top">
+              <span class="pill-tag">Compact Fusion</span>
+              <div class="bento-mid-stat">3.0 <span>GJ/s</span></div>
+            </div>
+            <h3 class="bento-title">Micro-Arc Power Systems</h3>
+            <p class="bento-text">
+              Miniaturized solid-state fusion architecture in a 76mm footprint — engineered for cardiac stabilization, high-density mobile robotics, and clean aviation propulsion.
+            </p>
+            <dl class="light-spec-list">
+              <div><dt>Diameter</dt><dd>76 mm</dd></div>
+              <div><dt>Core Cycle</dt><dd>Multi-Decade</dd></div>
+            </dl>
+          </article>
+
+          <article class="bento-card reveal">
+            <div class="bento-card-top">
+              <span class="pill-tag">Orbital Infrastructure</span>
+              <div class="bento-mid-stat">0.008 <span>ms</span></div>
+            </div>
+            <h3 class="bento-title">Veronica Orbital Relays</h3>
+            <p class="bento-text">
+              Low-Earth orbit power and telemetry relays delivering autonomous global coverage, disaster-response coordination, and zero-latency orbital communications.
+            </p>
+            <dl class="light-spec-list">
+              <div><dt>Orbital Plane</dt><dd>LEO / GEO-23</dd></div>
+              <div><dt>Orchestration</dt><dd>J.A.R.V.I.S. Class IV</dd></div>
+            </dl>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: CORE BUSINESS DIVISIONS (STONE ARCHITECTURAL GRID) -->
+    <section class="section section-stone" id="divisions">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow">02 / Global Operations</div>
+          <h2 class="section-title">Four pillars of engineering excellence.</h2>
+          <p class="section-desc">
+            Every Stark Industries division operates under one mandate: turn fundamental physics into dependable, real-world breakthroughs.
           </p>
         </div>
 
         <div class="divisions-grid">
-          <article class="division-card">
-            <div class="division-num">01</div>
-            <h3 class="card-title">Aerospace &amp; Propulsion</h3>
-            <p class="card-text">
-              Vectored repulsor flight dynamics, high-altitude stabilization, and acoustic-barrier suppression for next-generation civilian and strategic transport.
+          <article class="division-item reveal">
+            <div class="division-header">
+              <span class="division-index">01</span>
+              <span class="division-tag">Flight Systems</span>
+            </div>
+            <h3 class="division-title">Aerospace &amp; Propulsion</h3>
+            <p class="division-text">
+              Vectored repulsor dynamics, high-altitude inertial stabilization, and acoustic-barrier suppression engineered for next-generation civilian and strategic transport.
             </p>
-            <ul class="clean-list">
-              <li>Hypersonic propulsion systems</li>
-              <li>Inertial flight stabilization</li>
-              <li>Adaptive composite airframes</li>
-            </ul>
+            <div class="capability-tags">
+              <span>Hypersonic Thrust</span>
+              <span>Inertial Dampening</span>
+              <span>Composite Airframes</span>
+            </div>
           </article>
 
-          <article class="division-card">
-            <div class="division-num">02</div>
-            <h3 class="card-title">J.A.R.V.I.S. Artificial Intelligence</h3>
-            <p class="card-text">
-              Natural-language heuristics, predictive diagnostics, and resilient infrastructure orchestration powering Stark global operations.
+          <article class="division-item reveal">
+            <div class="division-header">
+              <span class="division-index">02</span>
+              <span class="division-tag">Enterprise AI</span>
+            </div>
+            <h3 class="division-title">J.A.R.V.I.S. Intelligence</h3>
+            <p class="division-text">
+              Natural-language heuristics, predictive diagnostics, and resilient autonomous infrastructure management coordinating Stark clean-energy grids worldwide.
             </p>
-            <ul class="clean-list">
-              <li>Sub-second quantum computation</li>
-              <li>Enterprise grid automation</li>
-              <li>Natural voice synthesis</li>
-            </ul>
+            <div class="capability-tags">
+              <span>Quantum Heuristics</span>
+              <span>Grid Automation</span>
+              <span>Voice Synthesis</span>
+            </div>
           </article>
 
-          <article class="division-card">
-            <div class="division-num">03</div>
-            <h3 class="card-title">Materials &amp; Nanotechnology</h3>
-            <p class="card-text">
-              Gold-titanium alloys and programmable micro-structures engineered for extreme thermal resistance, lightweight durability, and rapid deployment.
+          <article class="division-item reveal">
+            <div class="division-header">
+              <span class="division-index">03</span>
+              <span class="division-tag">Material Science</span>
+            </div>
+            <h3 class="division-title">Nanotechnology &amp; Alloys</h3>
+            <p class="division-text">
+              Proprietary gold-titanium composites and programmable micro-structures delivering unmatched thermal resilience, structural strength, and kinetic dispersion.
             </p>
-            <ul class="clean-list">
-              <li>Gold-titanium aerospace alloys</li>
-              <li>Programmable nano-assemblies</li>
-              <li>Kinetic dispersion shielding</li>
-            </ul>
+            <div class="capability-tags">
+              <span>Gold-Titanium Matrix</span>
+              <span>Programmable Matter</span>
+              <span>Thermal Shielding</span>
+            </div>
           </article>
 
-          <article class="division-card">
-            <div class="division-num">04</div>
-            <h3 class="card-title">Stark Medical &amp; Bionics</h3>
-            <p class="card-text">
-              Restoring mobility and independence through neural-interfaced prosthetics, precision neuro-stimulators, and cellular regeneration research.
+          <article class="division-item reveal">
+            <div class="division-header">
+              <span class="division-index">04</span>
+              <span class="division-tag">Life Sciences</span>
+            </div>
+            <h3 class="division-title">Stark Medical &amp; Bionics</h3>
+            <p class="division-text">
+              Restoring mobility and autonomy for veterans and patients through zero-latency neural-linked prosthetics and accelerated cellular repair research.
             </p>
-            <ul class="clean-list">
-              <li>Synaptic nerve interfacing</li>
-              <li>Zero-latency bionic actuation</li>
-              <li>Biomedical research grants</li>
-            </ul>
+            <div class="capability-tags">
+              <span>Synaptic Interfacing</span>
+              <span>Bionic Actuation</span>
+              <span>Biomedical Grants</span>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 3: THE ARMOR VAULT (DARK SHOWCASE) -->
-    <section class="section section-dark" id="vault">
+    <!-- SECTION 3: THE ARMOR VAULT (STUDIO OBSIDIAN SHOWCASE) -->
+    <section class="section section-obsidian" id="vault">
       <div class="container">
-        <div class="section-header section-header-dark">
-          <span class="section-eyebrow">Advanced Prototyping</span>
-          <h2 class="section-title">The Armor Vault</h2>
-          <p class="section-desc">
-            Inspect landmark exosuit architectures developed by Stark Industries Research &amp; Development.
-          </p>
+        <div class="vault-header-row reveal">
+          <div class="section-head section-head-dark">
+            <div class="eyebrow eyebrow-dark">03 / Advanced Prototyping</div>
+            <h2 class="section-title">The Armor Vault</h2>
+            <p class="section-desc">
+              Explore landmark exosuit architectures engineered by Stark Industries R&amp;D.
+            </p>
+          </div>
+
+          <div class="view-segmented" role="group" aria-label="Display mode">
+            <button type="button" class="seg-btn active" id="viewModePhoto">Photography</button>
+            <button type="button" class="seg-btn" id="viewModeSchematic">Schematic</button>
+          </div>
         </div>
 
-        <!-- Suit Tabs -->
-        <div class="vault-tabs" id="suitSelector" role="tablist">
-          <button class="vault-tab active" data-suit="mark3" role="tab">Mark III</button>
-          <button class="vault-tab" data-suit="mark5" role="tab">Mark I</button>
-          <button class="vault-tab" data-suit="mark44" role="tab">Mark XLIV Hulkbuster</button>
-          <button class="vault-tab" data-suit="mark50" role="tab">Mark XLII</button>
-          <button class="vault-tab" data-suit="mark85" role="tab">Mark VII</button>
+        <!-- Suit Selector Pills -->
+        <div class="vault-tabs reveal" id="suitSelector" role="tablist">
+          <button type="button" class="vault-tab active" data-suit="mark3" role="tab" aria-selected="true">Mark III</button>
+          <button type="button" class="vault-tab" data-suit="mark5" role="tab" aria-selected="false">Mark I</button>
+          <button type="button" class="vault-tab" data-suit="mark44" role="tab" aria-selected="false">Mark XLIV Hulkbuster</button>
+          <button type="button" class="vault-tab" data-suit="mark50" role="tab" aria-selected="false">Mark XLII</button>
+          <button type="button" class="vault-tab" data-suit="mark85" role="tab" aria-selected="false">Mark VII</button>
         </div>
 
-        <!-- Vault Showcase Card -->
-        <div class="vault-showcase">
-          <!-- Left Visual -->
-          <div class="vault-visual-col">
-            <div class="vault-view-switch">
-              <button class="view-switch-btn active" id="viewModePhoto">Photography</button>
-              <button class="view-switch-btn" id="viewModeSchematic">Schematic</button>
-            </div>
-
-            <div class="suit-stage" id="suitVisualFrame">
+        <!-- Studio Showcase -->
+        <div class="vault-panel reveal">
+          <!-- Left Clean Framed Studio Stage -->
+          <div class="vault-stage-col">
+            <div class="suit-stage">
               <div class="suit-photo-box" id="suitPhotoWrapper">
-                <img src="suit_mark3_clean.jpg" alt="Stark Industries Exosuit" id="suitPhotoImage" class="suit-photo-img" />
+                <img src="assets/suit_mark3.jpg" alt="Mark III Classic Red & Gold" id="suitPhotoImage" class="suit-photo-img" loading="lazy" />
               </div>
-
               <div class="suit-svg-box" id="suitSvgWrapper" style="display: none;"></div>
-
-              <!-- Clean Minimal Hotspots -->
-              <button type="button" class="hotspot hs-helmet" data-info="Neural J.A.R.V.I.S. optical interface with 360-degree environmental telemetry and precision targeting.">
-                <span class="hotspot-dot"></span>
-                <span class="hotspot-label">Helmet</span>
-              </button>
-              <button type="button" class="hotspot hs-arc" data-info="Central Unibeam powered by direct Arc fusion, calibrated for clean energy distribution and emergency output.">
-                <span class="hotspot-dot"></span>
-                <span class="hotspot-label">Arc Core</span>
-              </button>
-              <button type="button" class="hotspot hs-repulsor" data-info="Dual palm-mounted repulsor nodes providing precision flight stabilization and directional thrust.">
-                <span class="hotspot-dot"></span>
-                <span class="hotspot-label">Repulsors</span>
-              </button>
-              <button type="button" class="hotspot hs-thrusters" data-info="Vectored boot thrusters engineered for supersonic atmospheric flight and rapid vertical takeoff.">
-                <span class="hotspot-dot"></span>
-                <span class="hotspot-label">Thrusters</span>
-              </button>
             </div>
 
-            <div class="hotspot-caption" id="hotspotDetail">
-              <span class="caption-label">Subsystem Detail:</span>
-              <span class="caption-text" id="hotspotDetailText">Select or hover a marker on the exosuit to inspect subsystem specifications.</span>
+            <!-- Structured Subsystem Inspector (No Misaligned Floating Pins!) -->
+            <div class="subsystem-inspector">
+              <div class="subsystem-tabs" role="tablist" aria-label="Exosuit Subsystems">
+                <button type="button" class="sub-chip active" data-sub="helmet">Helmet HUD</button>
+                <button type="button" class="sub-chip" data-sub="arc">Arc Core</button>
+                <button type="button" class="sub-chip" data-sub="repulsor">Repulsors</button>
+                <button type="button" class="sub-chip" data-sub="thrusters">Thrusters</button>
+              </div>
+              <p class="subsystem-detail" id="subsystemDetailText">
+                Neural J.A.R.V.I.S. optical interface providing 360-degree environmental telemetry, flight path projection, and precision sensor lock.
+              </p>
             </div>
           </div>
 
-          <!-- Right Specifications -->
+          <!-- Right Executive Specifications -->
           <div class="vault-specs-col">
-            <div class="suit-code" id="suitCode">MK-03 // CLASSIC ARCHITECTURE</div>
-            <h3 class="suit-title" id="suitName">Mark III (Classic Red/Gold)</h3>
-            <p class="suit-description" id="suitBio">
-              The iconic suit engineered following the Mark II icing threshold incident. Constructed with gold-titanium alloy to mitigate atmospheric freezing while retaining structural strength.
-            </p>
+            <div>
+              <div class="mono-code accent-code" id="suitCode">MK-03 // CLASSIC ARCHITECTURE</div>
+              <h3 class="suit-title" id="suitName">Mark III (Classic Red &amp; Gold)</h3>
+              <p class="suit-bio" id="suitBio">
+                Engineered following the Mark II high-altitude icing threshold study. Constructed with a gold-titanium alloy to withstand stratospheric temperatures while maximizing structural durability.
+              </p>
+            </div>
 
-            <div class="perf-metrics">
-              <div class="perf-row">
-                <div class="perf-head">
-                  <span>Structural Durability</span>
-                  <strong id="statDurability">82%</strong>
-                </div>
-                <div class="perf-track"><div class="perf-bar" id="fillDurability" style="width: 82%"></div></div>
+            <div class="perf-stack">
+              <div class="perf-item">
+                <div class="perf-meta"><span>Structural Durability</span><strong id="statDurability">82%</strong></div>
+                <div class="perf-rail"><div class="perf-fill" id="fillDurability" style="width: 82%"></div></div>
               </div>
-
-              <div class="perf-row">
-                <div class="perf-head">
-                  <span>Flight Velocity &amp; Mobility</span>
-                  <strong id="statMobility">80%</strong>
-                </div>
-                <div class="perf-track"><div class="perf-bar" id="fillMobility" style="width: 80%"></div></div>
+              <div class="perf-item">
+                <div class="perf-meta"><span>Flight Velocity &amp; Mobility</span><strong id="statMobility">80%</strong></div>
+                <div class="perf-rail"><div class="perf-fill" id="fillMobility" style="width: 80%"></div></div>
               </div>
-
-              <div class="perf-row">
-                <div class="perf-head">
-                  <span>Energy Output</span>
-                  <strong id="statEnergy">85%</strong>
-                </div>
-                <div class="perf-track"><div class="perf-bar" id="fillEnergy" style="width: 85%"></div></div>
+              <div class="perf-item">
+                <div class="perf-meta"><span>Energy Discharge Output</span><strong id="statEnergy">85%</strong></div>
+                <div class="perf-rail"><div class="perf-fill" id="fillEnergy" style="width: 85%"></div></div>
               </div>
-
-              <div class="perf-row">
-                <div class="perf-head">
-                  <span>Modular Adaptation</span>
-                  <strong id="statNano">10%</strong>
-                </div>
-                <div class="perf-track"><div class="perf-bar" id="fillNano" style="width: 10%"></div></div>
+              <div class="perf-item">
+                <div class="perf-meta"><span>Modular Adaptation</span><strong id="statNano">10%</strong></div>
+                <div class="perf-rail"><div class="perf-fill" id="fillNano" style="width: 10%"></div></div>
               </div>
             </div>
 
-            <dl class="suit-meta-grid">
-              <div class="meta-cell">
-                <dt>Power Core</dt>
-                <dd id="specCore">Chest Arc Mk II</dd>
-              </div>
-              <div class="meta-cell">
-                <dt>Primary Alloy</dt>
-                <dd id="specAlloy">Gold-Titanium Plate</dd>
-              </div>
-              <div class="meta-cell">
-                <dt>Operating System</dt>
-                <dd id="specAi">J.A.R.V.I.S. Core 2.0</dd>
-              </div>
-              <div class="meta-cell">
-                <dt>First Deployed</dt>
-                <dd id="specDeploy">Los Angeles (2008)</dd>
-              </div>
+            <dl class="suit-spec-grid">
+              <div><dt>Power Core</dt><dd id="specCore">Chest Arc Mk II</dd></div>
+              <div><dt>Primary Alloy</dt><dd id="specAlloy">Gold-Titanium Plate</dd></div>
+              <div><dt>Operating System</dt><dd id="specAi">J.A.R.V.I.S. Core 2.0</dd></div>
+              <div><dt>First Deployed</dt><dd id="specDeploy">Los Angeles (2008)</dd></div>
             </dl>
 
-            <button class="btn btn-primary btn-full" id="simulateArmBtn">Run System Diagnostic</button>
+            <button type="button" class="btn btn-white btn-full" id="simulateArmBtn">Run System Diagnostic</button>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 4: J.A.R.V.I.S. COMMAND INTERFACE -->
-    <section class="section section-light" id="terminal">
+    <!-- SECTION 4: J.A.R.V.I.S. EXECUTIVE ASSISTANT (CLEAN LIGHT CONCIERGE) -->
+    <section class="section section-white" id="assistant">
       <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow">Heuristic Intelligence</span>
-          <h2 class="section-title">J.A.R.V.I.S. Command Interface</h2>
-          <p class="section-desc">
-            Query Stark Industries systems directly with real-time J.A.R.V.I.S. voice feedback. Select a quick command below or type your own.
-          </p>
-        </div>
-
-        <div class="terminal-card">
-          <div class="terminal-topbar">
-            <div class="terminal-dots" aria-hidden="true">
-              <span></span><span></span><span></span>
+        <div class="assistant-layout">
+          <div class="assistant-intro reveal">
+            <div class="eyebrow">04 / Heuristic Assistant</div>
+            <h2 class="section-title">Ask J.A.R.V.I.S. directly.</h2>
+            <p class="section-desc">
+              Query Stark Industries global clean-energy telemetry, Armor Vault inventories, or executive office briefings with real-time J.A.R.V.I.S. voice synthesis.
+            </p>
+            <div class="assistant-suggestions">
+              <span class="suggestions-label">Try asking</span>
+              <div class="prompt-pills">
+                <button type="button" class="prompt-pill" data-cmd="status">Global Grid Status</button>
+                <button type="button" class="prompt-pill" data-cmd="suits">Armor Vault Inventory</button>
+                <button type="button" class="prompt-pill" data-cmd="jarvis">System Check</button>
+                <button type="button" class="prompt-pill" data-cmd="pepper">Executive Briefing</button>
+                <button type="button" class="prompt-pill" data-cmd="iamironman">Executive Auth</button>
+                <button type="button" class="prompt-pill" data-cmd="help">All Commands</button>
+              </div>
             </div>
-            <div class="terminal-title">jarvis@starkindustries.com — Secure Console</div>
-            <div class="terminal-status" id="voiceStatusBadge">Voice Ready</div>
           </div>
 
-          <div class="terminal-quickbar">
-            <span class="quickbar-label">Quick commands:</span>
-            <button type="button" class="cmd-chip" data-cmd="help">help</button>
-            <button type="button" class="cmd-chip" data-cmd="status">status</button>
-            <button type="button" class="cmd-chip" data-cmd="suits">suits</button>
-            <button type="button" class="cmd-chip" data-cmd="jarvis">jarvis</button>
-            <button type="button" class="cmd-chip" data-cmd="pepper">pepper</button>
-            <button type="button" class="cmd-chip" data-cmd="iamironman">iamironman</button>
-            <button type="button" class="cmd-chip" data-cmd="clear">clear</button>
-          </div>
+          <div class="concierge-card reveal">
+            <div class="concierge-header">
+              <div class="concierge-id">
+                <span class="status-dot"></span>
+                <div>
+                  <div class="concierge-name">J.A.R.V.I.S.</div>
+                  <div class="concierge-sub">Stark Enterprise Heuristic v8.4</div>
+                </div>
+              </div>
+              <div class="concierge-controls">
+                <span class="voice-pill" id="voiceStatusBadge">Voice Active</span>
+                <button type="button" class="text-btn" id="clearChatBtn">Clear</button>
+              </div>
+            </div>
 
-          <div class="terminal-output" id="terminalBody">
-            <div class="term-line">J.A.R.V.I.S. v8.4.1 Online. All primary corporate and clean-energy systems nominal.</div>
-            <div class="term-line term-muted">Type "help" or click any command above to interact with J.A.R.V.I.S.</div>
-          </div>
+            <div class="concierge-feed" id="terminalBody" aria-live="polite">
+              <div class="msg msg-ai">
+                <div class="msg-sender">J.A.R.V.I.S.</div>
+                <div class="msg-bubble">Good day. All Stark Industries clean-energy grids and corporate telemetry systems are operating within optimal parameters. How may I assist you?</div>
+              </div>
+            </div>
 
-          <div class="terminal-input-bar">
-            <span class="term-prompt">stark@corp:~$</span>
-            <input type="text" id="termInput" class="term-input" placeholder="Enter command (e.g. status, suits, jarvis)..." autocomplete="off" spellcheck="false" />
-            <button type="button" id="termSubmitBtn" class="btn btn-primary btn-sm">Run</button>
+            <form class="concierge-input-bar" id="conciergeForm">
+              <input type="text" id="termInput" class="concierge-input" placeholder="Ask J.A.R.V.I.S. (e.g. status, suits, pepper, help)..." autocomplete="off" spellcheck="false" />
+              <button type="submit" id="termSubmitBtn" class="send-btn" aria-label="Send command">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                </svg>
+              </button>
+            </form>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 5: LEADERSHIP & THE SEPTEMBER FOUNDATION -->
-    <section class="section section-muted" id="foundation">
+    <!-- SECTION 5: LEADERSHIP & SEPTEMBER FOUNDATION (EDITORIAL PORTRAITS) -->
+    <section class="section section-stone" id="leadership">
       <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow">Leadership &amp; Philanthropy</span>
+        <div class="section-head reveal">
+          <div class="eyebrow">05 / Leadership &amp; Philanthropy</div>
           <h2 class="section-title">The September Foundation</h2>
           <p class="section-desc">
             "No amount of money ever bought a second of time — but it can fund the minds that will build a better tomorrow."
@@ -447,16 +484,16 @@
         </div>
 
         <div class="leadership-grid">
-          <article class="leader-card">
-            <div class="leader-media">
-              <img src="tony_stark.jpg" alt="Anthony Edward Stark" class="leader-photo" />
+          <article class="leader-card reveal">
+            <div class="leader-portrait-wrap">
+              <img src="assets/tony_stark.jpg" alt="Anthony Edward Stark" class="leader-portrait" loading="lazy" />
             </div>
-            <div class="leader-body">
-              <span class="leader-badge">Founder</span>
+            <div class="leader-content">
+              <span class="pill-tag">Founder</span>
               <h3 class="leader-name">Anthony Edward Stark</h3>
               <p class="leader-role">Founder, Chief Technical Architect</p>
               <p class="leader-bio">
-                Visionary engineer, creator of the clean Arc Reactor, and principal architect behind Stark Industries' global clean energy transition.
+                Visionary engineer, inventor of the clean Arc Reactor, and principal architect behind Stark Industries' global clean energy transformation.
               </p>
               <blockquote class="leader-quote">
                 "If we can't protect the Earth, you can be damn well sure we'll avenge it."
@@ -464,16 +501,16 @@
             </div>
           </article>
 
-          <article class="leader-card">
-            <div class="leader-media">
-              <img src="pepper_potts.jpg" alt="Virginia Pepper Potts" class="leader-photo" />
+          <article class="leader-card reveal">
+            <div class="leader-portrait-wrap">
+              <img src="assets/pepper_potts.jpg" alt="Virginia Pepper Potts" class="leader-portrait" loading="lazy" />
             </div>
-            <div class="leader-body">
-              <span class="leader-badge">Executive Leadership</span>
+            <div class="leader-content">
+              <span class="pill-tag">Executive Leadership</span>
               <h3 class="leader-name">Virginia "Pepper" Potts</h3>
               <p class="leader-role">Chief Executive Officer</p>
               <p class="leader-bio">
-                Leading global corporate governance and steering Stark Industries into the world's premier zero-emission technology conglomerate.
+                Directing global corporate governance and steering Stark Industries as the world's premier zero-emission aerospace and energy conglomerate.
               </p>
               <blockquote class="leader-quote">
                 "We are not just a company. We are custodians of the technology that will preserve our world."
@@ -482,17 +519,22 @@
           </article>
         </div>
 
-        <!-- Grant Callout Banner -->
-        <div class="grant-banner">
-          <div class="grant-info">
-            <span class="section-eyebrow">MIT &amp; Global Research Initiative</span>
+        <!-- Architectural Dark Grant Callout -->
+        <div class="grant-card reveal">
+          <div class="grant-copy">
+            <div class="eyebrow eyebrow-dark">MIT &amp; Global Research Initiative</div>
             <h3>September Foundation Innovation Grants</h3>
             <p>
-              Supporting independent researchers, university teams, and bold prototypes solving real-world clean energy and engineering challenges without bureaucratic red tape.
+              Unconditional research funding for university engineers, independent inventors, and bold prototypes solving clean energy and biomedical challenges without bureaucratic red tape.
             </p>
           </div>
-          <div class="grant-cta">
-            <button type="button" class="btn btn-primary" id="applyGrantBtn">Submit Grant Proposal</button>
+          <div class="grant-action">
+            <button type="button" class="btn btn-white" id="applyGrantBtn">
+              <span>Submit Grant Proposal</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+              </svg>
+            </button>
           </div>
         </div>
       </div>
@@ -503,22 +545,22 @@
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
-        <div class="footer-brand-col">
-          <a href="#hero" class="brand-logo footer-brand-logo" aria-label="Stark Industries">
-            <img src="stark_logo.png" alt="Stark Industries" class="brand-logo-img footer-logo-img" />
+        <div class="footer-brand">
+          <a href="#hero" class="brand-logo" aria-label="Stark Industries">
+            <img src="assets/stark_logo.svg" alt="Stark Industries" class="footer-logo-img" width="168" height="48" />
           </a>
           <p class="footer-tagline">
-            Changing the world for a better tomorrow through clean energy, advanced aerospace, and responsible innovation.
+            Changing the world for a better tomorrow through clean energy, advanced aerospace, and responsible engineering.
           </p>
         </div>
 
         <div class="footer-col">
-          <h4>Global Facilities</h4>
+          <h4>Facilities</h4>
           <ul>
             <li>Stark Tower, New York City</li>
             <li>Point Dume Research Lab, Malibu</li>
             <li>Upstate Innovation Campus, NY</li>
-            <li>Stark Clean Energy Plant, Bern</li>
+            <li>Clean Energy Plant, Bern</li>
           </ul>
         </div>
 
@@ -533,12 +575,13 @@
         </div>
 
         <div class="footer-col">
-          <h4>Corporate</h4>
+          <h4>Navigation</h4>
           <ul>
             <li><a href="#energy">Clean Energy</a></li>
             <li><a href="#divisions">Business Divisions</a></li>
-            <li><a href="#vault">Research &amp; Vault</a></li>
-            <li><a href="#foundation">Executive Leadership</a></li>
+            <li><a href="#vault">The Armor Vault</a></li>
+            <li><a href="#assistant">J.A.R.V.I.S. Assistant</a></li>
+            <li><a href="#leadership">Executive Leadership</a></li>
           </ul>
         </div>
       </div>
@@ -555,13 +598,15 @@
     <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
       <div class="modal-header">
         <h3 id="modalTitle">Stark Industries Notice</h3>
-        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close modal">✕</button>
+        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close modal">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
       </div>
-      <div class="modal-body" id="modalBody">
-        Processing request...
-      </div>
+      <div class="modal-body" id="modalBody"></div>
       <div class="modal-footer">
-        <button type="button" class="btn btn-primary btn-sm" id="modalActionBtn">Close</button>
+        <button type="button" class="btn btn-dark btn-sm" id="modalActionBtn">Close</button>
       </div>
     </div>
   </div>

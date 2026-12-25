@@ -1,5 +1,5 @@
 // ==========================================================================
-// STARK INDUSTRIES — CORPORATE INTERACTIVE ENGINE
+// STARK INDUSTRIES — ARCHITECTURAL CORPORATE ENGINE & PWA
 // ==========================================================================
 
 const SUIT_DATA = {
@@ -15,7 +15,13 @@ const SUIT_DATA = {
     alloy: 'Gold-Titanium Plate',
     ai: 'J.A.R.V.I.S. Core 2.0',
     deploy: 'Los Angeles (2008)',
-    photo: 'suit_mark3_clean.jpg',
+    photo: 'assets/suit_mark3.jpg',
+    subsystems: {
+      helmet: 'Neural J.A.R.V.I.S. optical interface providing 360-degree environmental telemetry, flight path projection, and precision sensor lock.',
+      arc: 'Central Unibeam powered by direct Mark II Arc fusion, calibrated for continuous clean power distribution across all flight actuators.',
+      repulsor: 'Dual palm-mounted repulsor stabilizers providing fine-grain directional flight control and defensive concussive discharge.',
+      thrusters: 'Supersonic boot propulsion nozzles engineered for high-altitude atmospheric climb and precision vertical landing.'
+    },
     wireframeSvg: `
       <svg viewBox="0 0 200 280" width="100%" height="100%">
         <defs>
@@ -25,19 +31,19 @@ const SUIT_DATA = {
             <stop offset="100%" stop-color="transparent"/>
           </radialGradient>
         </defs>
-        <polygon points="85,30 115,30 125,50 115,75 85,75 75,50" fill="none" stroke="#94a3b8" stroke-width="2"/>
-        <line x1="86" y1="52" x2="98" y2="52" stroke="#38bdf8" stroke-width="3"/>
-        <line x1="102" y1="52" x2="114" y2="52" stroke="#38bdf8" stroke-width="3"/>
-        <polygon points="70,80 130,80 145,140 120,170 80,170 55,140" fill="none" stroke="#38bdf8" stroke-width="2"/>
-        <circle cx="100" cy="115" r="16" fill="url(#arcGlow3)" stroke="#38bdf8" stroke-width="2"/>
+        <polygon points="85,30 115,30 125,50 115,75 85,75 75,50" fill="none" stroke="#94a3b8" stroke-width="1.8"/>
+        <line x1="86" y1="52" x2="98" y2="52" stroke="#38bdf8" stroke-width="2.5"/>
+        <line x1="102" y1="52" x2="114" y2="52" stroke="#38bdf8" stroke-width="2.5"/>
+        <polygon points="70,80 130,80 145,140 120,170 80,170 55,140" fill="none" stroke="#38bdf8" stroke-width="1.8"/>
+        <circle cx="100" cy="115" r="16" fill="url(#arcGlow3)" stroke="#38bdf8" stroke-width="1.8"/>
         <polygon points="50,85 70,80 50,150 35,145" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
         <polygon points="150,85 130,80 150,150 165,145" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
-        <circle cx="42" cy="155" r="5" fill="#38bdf8"/>
-        <circle cx="158" cy="155" r="5" fill="#38bdf8"/>
+        <circle cx="42" cy="155" r="4.5" fill="#38bdf8"/>
+        <circle cx="158" cy="155" r="4.5" fill="#38bdf8"/>
         <polygon points="80,170 100,175 95,250 80,250" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
         <polygon points="120,170 100,175 105,250 120,250" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
-        <rect x="75" y="250" width="22" height="12" fill="none" stroke="#38bdf8" stroke-width="2"/>
-        <rect x="103" y="250" width="22" height="12" fill="none" stroke="#38bdf8" stroke-width="2"/>
+        <rect x="75" y="250" width="22" height="12" fill="none" stroke="#38bdf8" stroke-width="1.8"/>
+        <rect x="103" y="250" width="22" height="12" fill="none" stroke="#38bdf8" stroke-width="1.8"/>
       </svg>
     `
   },
@@ -53,10 +59,16 @@ const SUIT_DATA = {
     alloy: 'Reinforced Steel Alloy',
     ai: 'Manual Telemetry',
     deploy: 'Proof-of-Concept (2008)',
-    photo: 'suit_mark1.jpg',
+    photo: 'assets/suit_mark1.jpg',
+    subsystems: {
+      helmet: 'Hand-forged armored visor with mechanical sightline slits and reinforced ballistic faceplate.',
+      arc: 'First-generation palladium Mini-Arc Reactor delivering 3 gigajoules per second in a 76mm field-built chassis.',
+      repulsor: 'Early hydraulic arm actuators engineered for heavy structural breaching and high-torque lifting.',
+      thrusters: 'Single-stage rocket propulsion jets validating human-scale powered vertical lift.'
+    },
     wireframeSvg: `
       <svg viewBox="0 0 200 280" width="100%" height="100%">
-        <polygon points="85,30 115,30 120,70 80,70" fill="none" stroke="#94a3b8" stroke-width="2"/>
+        <polygon points="85,30 115,30 120,70 80,70" fill="none" stroke="#94a3b8" stroke-width="1.8"/>
         <line x1="88" y1="50" x2="98" y2="50" stroke="#38bdf8" stroke-width="2"/>
         <line x1="102" y1="50" x2="112" y2="50" stroke="#38bdf8" stroke-width="2"/>
         <rect x="70" y="75" width="60" height="20" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
@@ -82,21 +94,27 @@ const SUIT_DATA = {
     alloy: 'Reinforced Gold-Titanium',
     ai: 'Veronica Heuristics',
     deploy: 'Johannesburg (2015)',
-    photo: 'suit_hulkbuster.jpg',
+    photo: 'assets/suit_hulkbuster.jpg',
+    subsystems: {
+      helmet: 'Multi-layer armored dome housing panoramic orbital satellite uplink and real-time structural stress diagnostics.',
+      arc: 'Eleven distributed Mini-Arc Reactors feeding independent hydraulic limbs and primary chest core.',
+      repulsor: 'Jackhammer-assisted modular forearms replaceable mid-deployment via orbital Veronica pods.',
+      thrusters: 'High-thrust heavy-lift vectored boosters engineered for rapid stabilization of multi-ton mass.'
+    },
     wireframeSvg: `
       <svg viewBox="0 0 200 280" width="100%" height="100%">
-        <rect x="80" y="20" width="40" height="35" rx="8" fill="none" stroke="#94a3b8" stroke-width="2.5"/>
-        <line x1="86" y1="36" x2="96" y2="36" stroke="#38bdf8" stroke-width="4"/>
-        <line x1="104" y1="36" x2="114" y2="36" stroke="#38bdf8" stroke-width="4"/>
-        <polygon points="50,60 150,60 170,140 140,175 60,175 30,140" fill="none" stroke="#38bdf8" stroke-width="3"/>
-        <circle cx="100" cy="115" r="22" fill="none" stroke="#38bdf8" stroke-width="3"/>
+        <rect x="80" y="20" width="40" height="35" rx="8" fill="none" stroke="#94a3b8" stroke-width="2"/>
+        <line x1="86" y1="36" x2="96" y2="36" stroke="#38bdf8" stroke-width="3.5"/>
+        <line x1="104" y1="36" x2="114" y2="36" stroke="#38bdf8" stroke-width="3.5"/>
+        <polygon points="50,60 150,60 170,140 140,175 60,175 30,140" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
+        <circle cx="100" cy="115" r="22" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
         <circle cx="100" cy="115" r="9" fill="#ffffff"/>
-        <rect x="10" y="70" width="35" height="85" rx="10" fill="none" stroke="#94a3b8" stroke-width="2.5"/>
-        <rect x="155" y="70" width="35" height="85" rx="10" fill="none" stroke="#94a3b8" stroke-width="2.5"/>
-        <circle cx="28" cy="165" r="8" fill="#38bdf8"/>
-        <circle cx="172" cy="165" r="8" fill="#38bdf8"/>
-        <rect x="58" y="180" width="36" height="80" rx="8" fill="none" stroke="#94a3b8" stroke-width="2.5"/>
-        <rect x="106" y="180" width="36" height="80" rx="8" fill="none" stroke="#94a3b8" stroke-width="2.5"/>
+        <rect x="10" y="70" width="35" height="85" rx="10" fill="none" stroke="#94a3b8" stroke-width="2"/>
+        <rect x="155" y="70" width="35" height="85" rx="10" fill="none" stroke="#94a3b8" stroke-width="2"/>
+        <circle cx="28" cy="165" r="7" fill="#38bdf8"/>
+        <circle cx="172" cy="165" r="7" fill="#38bdf8"/>
+        <rect x="58" y="180" width="36" height="80" rx="8" fill="none" stroke="#94a3b8" stroke-width="2"/>
+        <rect x="106" y="180" width="36" height="80" rx="8" fill="none" stroke="#94a3b8" stroke-width="2"/>
       </svg>
     `
   },
@@ -112,14 +130,20 @@ const SUIT_DATA = {
     alloy: 'Micro-Alloy Prehensile Mesh',
     ai: 'J.A.R.V.I.S. Core 4.0',
     deploy: 'Malibu & Miami (2013)',
-    photo: 'suit_mark42.jpg',
+    photo: 'assets/suit_mark42.jpg',
+    subsystems: {
+      helmet: 'Sub-dermal biometric transceiver linking directly to J.A.R.V.I.S. for remote piloting across continents.',
+      arc: 'High-efficiency solid-state Vibranium Arc Matrix with rapid-charge reserve cells in every armor plate.',
+      repulsor: 'Independent micro-propulsion modules allowing each gauntlet to fly autonomously to the operator.',
+      thrusters: 'Synchronized multi-segment micro-thrusters supporting mid-air assembly and agile low-altitude flight.'
+    },
     wireframeSvg: `
       <svg viewBox="0 0 200 280" width="100%" height="100%">
-        <path d="M85,25 Q100,15 115,25 Q125,55 100,75 Q75,55 85,25 Z" fill="none" stroke="#38bdf8" stroke-width="2"/>
+        <path d="M85,25 Q100,15 115,25 Q125,55 100,75 Q75,55 85,25 Z" fill="none" stroke="#38bdf8" stroke-width="1.8"/>
         <line x1="88" y1="45" x2="97" y2="45" stroke="#ffffff" stroke-width="2"/>
         <line x1="103" y1="45" x2="112" y2="45" stroke="#ffffff" stroke-width="2"/>
-        <path d="M70,80 Q100,75 130,80 Q145,130 115,165 Q100,170 85,165 Q55,130 70,80 Z" fill="none" stroke="#94a3b8" stroke-width="2"/>
-        <polygon points="100,95 118,125 82,125" fill="#ffffff" stroke="#38bdf8" stroke-width="2"/>
+        <path d="M70,80 Q100,75 130,80 Q145,130 115,165 Q100,170 85,165 Q55,130 70,80 Z" fill="none" stroke="#94a3b8" stroke-width="1.8"/>
+        <polygon points="100,95 118,125 82,125" fill="#ffffff" stroke="#38bdf8" stroke-width="1.8"/>
         <path d="M50,80 Q30,60 20,40 Q40,90 55,110" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="3,3"/>
         <path d="M150,80 Q170,60 180,40 Q160,90 145,110" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="3,3"/>
         <path d="M82,168 L76,260 L92,260 L98,172" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
@@ -139,17 +163,23 @@ const SUIT_DATA = {
     alloy: 'Gold-Titanium Battle Plate',
     ai: 'J.A.R.V.I.S. Tactical',
     deploy: 'New York City (2012)',
-    photo: 'suit_mark7.jpg',
+    photo: 'assets/suit_mark7.jpg',
+    subsystems: {
+      helmet: 'Multi-target tactical tracking HUD capable of locking onto dozens of airborne trajectories simultaneously.',
+      arc: 'High-capacity circular Vibranium Arc Core built to absorb and redirect massive electrical surges.',
+      repulsor: 'Reinforced wrist-mounted laser emitters paired with high-output directional repulsor palms.',
+      thrusters: 'Detachable dorsal auxiliary rocket pack engineered for rapid high-altitude intercept maneuvers.'
+    },
     wireframeSvg: `
       <svg viewBox="0 0 200 280" width="100%" height="100%">
-        <path d="M82,22 Q100,12 118,22 Q130,55 100,75 Q70,55 82,22 Z" fill="none" stroke="#94a3b8" stroke-width="2.5"/>
-        <line x1="86" y1="44" x2="96" y2="44" stroke="#38bdf8" stroke-width="3"/>
-        <line x1="104" y1="44" x2="114" y2="44" stroke="#38bdf8" stroke-width="3"/>
-        <polygon points="65,78 135,78 145,135 120,170 80,170 55,135" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
-        <polygon points="100,90 120,125 80,125" fill="#38bdf8" stroke="#ffffff" stroke-width="2"/>
+        <path d="M82,22 Q100,12 118,22 Q130,55 100,75 Q70,55 82,22 Z" fill="none" stroke="#94a3b8" stroke-width="2"/>
+        <line x1="86" y1="44" x2="96" y2="44" stroke="#38bdf8" stroke-width="2.8"/>
+        <line x1="104" y1="44" x2="114" y2="44" stroke="#38bdf8" stroke-width="2.8"/>
+        <polygon points="65,78 135,78 145,135 120,170 80,170 55,135" fill="none" stroke="#38bdf8" stroke-width="2"/>
+        <polygon points="100,90 120,125 80,125" fill="#38bdf8" stroke="#ffffff" stroke-width="1.8"/>
         <circle cx="100" cy="112" r="6" fill="#ffffff"/>
-        <polygon points="78,172 98,172 94,260 76,260" fill="none" stroke="#94a3b8" stroke-width="2"/>
-        <polygon points="122,172 102,172 106,260 124,260" fill="none" stroke="#94a3b8" stroke-width="2"/>
+        <polygon points="78,172 98,172 94,260 76,260" fill="none" stroke="#94a3b8" stroke-width="1.8"/>
+        <polygon points="122,172 102,172 106,260 124,260" fill="none" stroke="#94a3b8" stroke-width="1.8"/>
       </svg>
     `
   }
@@ -189,25 +219,45 @@ function speakJarvis(text) {
     utterance.pitch = 0.94;
     utterance.volume = 0.95;
     window.speechSynthesis.speak(utterance);
-  } catch (e) {
-    // Graceful fallback
-  }
+  } catch (e) {}
 }
 
-// --- HEADER SCROLL STATE ---
+// --- HEADER SCROLL ---
 function setupHeaderScroll() {
   const header = document.getElementById('siteHeader');
   if (!header) return;
-  const onScroll = () => {
-    header.classList.toggle('scrolled', window.scrollY > 24);
-  };
+  const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 20);
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 }
 
+// --- SCROLL REVEAL ---
+function setupScrollReveal() {
+  const els = document.querySelectorAll('.reveal');
+  if (!els.length || !('IntersectionObserver' in window)) return;
+
+  document.documentElement.classList.add('js-ready');
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in-view');
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+  );
+
+  els.forEach((el) => observer.observe(el));
+}
+
 // --- ARMOR VAULT ---
 function setupSuitSelector() {
-  const buttons = document.querySelectorAll('.vault-tab');
+  const tabs = document.querySelectorAll('.vault-tab');
+  const subChips = document.querySelectorAll('.sub-chip');
+  const subDetailText = document.getElementById('subsystemDetailText');
+
   const svgWrapper = document.getElementById('suitSvgWrapper');
   const photoWrapper = document.getElementById('suitPhotoWrapper');
   const photoImage = document.getElementById('suitPhotoImage');
@@ -230,6 +280,9 @@ function setupSuitSelector() {
   const specAi = document.getElementById('specAi');
   const specDeploy = document.getElementById('specDeploy');
 
+  let activeSuitKey = 'mark3';
+  let activeSubKey = 'helmet';
+
   function setViewMode(mode) {
     const isPhoto = mode === 'photo';
     if (viewModePhotoBtn) viewModePhotoBtn.classList.toggle('active', isPhoto);
@@ -238,14 +291,25 @@ function setupSuitSelector() {
     if (svgWrapper) svgWrapper.style.display = isPhoto ? 'none' : 'block';
   }
 
-  if (viewModePhotoBtn) viewModePhotoBtn.addEventListener('click', () => setViewMode('photo'));
-  if (viewModeSchematicBtn) viewModeSchematicBtn.addEventListener('click', () => setViewMode('schematic'));
+  function updateSubsystem(subKey) {
+    activeSubKey = subKey;
+    subChips.forEach((c) => c.classList.toggle('active', c.dataset.sub === subKey));
+    const suit = SUIT_DATA[activeSuitKey];
+    if (suit && subDetailText) {
+      subDetailText.textContent = suit.subsystems[subKey] || '';
+    }
+  }
 
   function updateSuit(key) {
     const data = SUIT_DATA[key];
     if (!data) return;
+    activeSuitKey = key;
 
-    buttons.forEach((b) => b.classList.toggle('active', b.dataset.suit === key));
+    tabs.forEach((t) => {
+      const isActive = t.dataset.suit === key;
+      t.classList.toggle('active', isActive);
+      t.setAttribute('aria-selected', String(isActive));
+    });
 
     suitCode.textContent = data.code;
     suitName.textContent = data.name;
@@ -269,178 +333,146 @@ function setupSuitSelector() {
     specDeploy.textContent = data.deploy;
 
     if (photoImage && data.photo) {
-      photoImage.style.opacity = '0.25';
+      photoImage.style.opacity = '0.2';
       setTimeout(() => {
         photoImage.src = data.photo;
         photoImage.alt = data.name;
         photoImage.style.opacity = '1';
-      }, 120);
+      }, 110);
     }
 
-    if (svgWrapper) {
-      svgWrapper.innerHTML = data.wireframeSvg;
-    }
+    if (svgWrapper) svgWrapper.innerHTML = data.wireframeSvg;
+    updateSubsystem(activeSubKey);
   }
 
-  buttons.forEach((btn) => {
-    btn.addEventListener('click', () => updateSuit(btn.dataset.suit));
-  });
+  if (viewModePhotoBtn) viewModePhotoBtn.addEventListener('click', () => setViewMode('photo'));
+  if (viewModeSchematicBtn) viewModeSchematicBtn.addEventListener('click', () => setViewMode('schematic'));
+
+  tabs.forEach((tab) => tab.addEventListener('click', () => updateSuit(tab.dataset.suit)));
+  subChips.forEach((chip) => chip.addEventListener('click', () => updateSubsystem(chip.dataset.sub)));
 
   updateSuit('mark3');
   setViewMode('photo');
 
-  // Hotspots
-  const hotspots = document.querySelectorAll('.hotspot');
-  const detailText = document.getElementById('hotspotDetailText');
-
-  hotspots.forEach((hs) => {
-    const showInfo = () => {
-      if (detailText) detailText.textContent = hs.dataset.info;
-    };
-    hs.addEventListener('mouseenter', showInfo);
-    hs.addEventListener('focus', showInfo);
-    hs.addEventListener('click', showInfo);
-  });
-
-  // Diagnostic modal trigger
   const simBtn = document.getElementById('simulateArmBtn');
   if (simBtn) {
     simBtn.addEventListener('click', () => {
-      speakJarvis('All exosuit diagnostics nominal. Power levels at one hundred percent.');
+      const suit = SUIT_DATA[activeSuitKey];
+      speakJarvis(`${suit.name} diagnostics nominal. Power levels at one hundred percent.`);
       openModal(
-        'Exosuit System Diagnostic',
-        '<p><strong>Arc Power Core:</strong> 100% Optimal<br/><strong>Flight Stabilization:</strong> Calibrated<br/><strong>Telemetry Uplink:</strong> Online</p><p style="margin-top:12px;color:#64748b;">"Sometimes you gotta run before you can walk." — Tony Stark</p>'
+        `${suit.name} — Diagnostic Report`,
+        `<p><strong>Arc Power Core:</strong> 100% Optimal (${suit.core})<br/><strong>Structural Alloy:</strong> ${suit.alloy}<br/><strong>Flight Calibration:</strong> Verified &amp; Online</p><p style="margin-top:14px;color:#6b7280;">"Sometimes you gotta run before you can walk." — Tony Stark</p>`
       );
     });
   }
 }
 
-// --- J.A.R.V.I.S. TERMINAL ---
-function setupTerminal() {
-  const body = document.getElementById('terminalBody');
+// --- J.A.R.V.I.S. EXECUTIVE CONCIERGE ---
+function setupAssistant() {
+  const feed = document.getElementById('terminalBody');
   const input = document.getElementById('termInput');
-  const submitBtn = document.getElementById('termSubmitBtn');
-  const quickChips = document.querySelectorAll('.cmd-chip');
+  const form = document.getElementById('conciergeForm');
+  const clearBtn = document.getElementById('clearChatBtn');
+  const pills = document.querySelectorAll('.prompt-pill');
 
-  if (!body || !input) return;
+  if (!feed || !input) return;
 
-  const COMMANDS = {
-    help: () => {
-      speakJarvis('Displaying authorized Stark Industries command directory.');
-      return [
-        'AVAILABLE COMMANDS:',
-        '  status       - Corporate clean-energy grid & orbital telemetry',
-        '  suits        - Active exosuit inventory in the Armor Vault',
-        '  jarvis       - Query J.A.R.V.I.S. operational status',
-        '  avengers     - Strategic response team readiness',
-        '  pepper       - Executive office message status',
-        '  iamironman   - Executive authentication protocol',
-        '  clear        - Clear console output'
-      ];
+  const RESPONSES = {
+    help: {
+      voice: 'Displaying authorized Stark Industries commands.',
+      text: 'Available commands:\n• status — Global clean-energy grid & orbital telemetry\n• suits — Active Armor Vault inventory\n• jarvis — Heuristic system health check\n• pepper — Executive office briefing\n• avengers — Strategic response readiness\n• iamironman — Executive authentication'
     },
-    status: () => {
-      speakJarvis('All primary grids are operational, sir. Global Arc output is nominal.');
-      return [
-        'STARK INDUSTRIES GLOBAL STATUS:',
-        '  • Metropolitan Arc Grid: 100% Operational (4,892 GW)',
-        '  • Orbital Relays: GEO-23 stable, 0.008 ms latency',
-        '  • Carbon Footprint: Zero-emission certified',
-        '  • Corporate Status: NYSE STARK $1,428.60 (+18.4%)'
-      ];
+    status: {
+      voice: 'All primary grids are operational, sir. Global Arc output is nominal at four thousand eight hundred ninety-two gigawatts.',
+      text: 'Global Operations Telemetry:\n• Metropolitan Arc Grid: 100% Operational (4,892 GW)\n• Orbital Relays: GEO-23 stable, 0.008 ms latency\n• Emissions Profile: Zero-Carbon Certified\n• Market Ticker: NYSE STARK $1,428.60 (+18.4%)'
     },
-    suits: () => {
-      speakJarvis('Accessing the armor vault. All exosuit prototypes are standing by.');
-      return [
-        'ARMOR VAULT INVENTORY:',
-        '  • Mark III  — Classic Gold-Titanium Showroom',
-        '  • Mark I    — Original Prototype',
-        '  • Mark XLIV — Veronica Hulkbuster Platform',
-        '  • Mark XLII — Autonomous Prehensile System',
-        '  • Mark VII  — Heavy Tactical Architecture'
-      ];
+    suits: {
+      voice: 'Accessing the Armor Vault. Five flagship exosuit architectures are standing by.',
+      text: 'Armor Vault Inventory:\n• Mark III — Classic Gold-Titanium\n• Mark I — Original Proof-of-Concept\n• Mark XLIV — Veronica Hulkbuster Platform\n• Mark XLII — Autonomous Prehensile System\n• Mark VII — Heavy Tactical Architecture'
     },
-    jarvis: () => {
-      speakJarvis('Always at your service, sir. All corporate systems are functioning within normal parameters.');
-      return [
-        'J.A.R.V.I.S.: "At your service, sir. All corporate and clean-energy systems are functioning within normal parameters."'
-      ];
+    jarvis: {
+      voice: 'Always at your service, sir. All corporate and clean-energy systems are functioning within optimal parameters.',
+      text: 'At your service, sir. All corporate, aerospace, and clean-energy systems are operating within optimal parameters.'
     },
-    avengers: () => {
-      speakJarvis('Strategic response telemetry linked. All channels nominal.');
-      return [
-        'STRATEGIC RESPONSE INITIATIVE:',
-        '  • Tactical Operations: Active',
-        '  • Gamma Research Lab: Containment stable',
-        '  • Global Communications: Encrypted'
-      ];
+    pepper: {
+      voice: 'Connecting to Miss Potts executive briefing.',
+      text: 'Executive Office — Virginia "Pepper" Potts:\n"Board review begins at 14:00 at Stark Tower. Our Q4 Zero-Carbon Transition report is finalized and ready for release."'
     },
-    pepper: () => {
-      speakJarvis('Connecting to Miss Potts executive office.');
-      return [
-        'EXECUTIVE OFFICE — VIRGINIA POTTS: "Board briefing begins at 14:00 at Stark Tower. Clean Energy Q4 report is ready for review."'
-      ];
+    avengers: {
+      voice: 'Strategic response telemetry linked. All channels nominal.',
+      text: 'Strategic Response Telemetry:\n• Tactical Readiness: Active\n• Gamma Research Lab: Containment Stable\n• Orbital Communications: Quantum-Encrypted'
     },
-    iamironman: () => {
-      speakJarvis('Authentication accepted, Mister Stark. Welcome back.');
-      return [
-        '>>> EXECUTIVE AUTHENTICATION ACCEPTED: ANTHONY EDWARD STARK',
-        '>>> "And I... am... Iron Man."'
-      ];
-    },
-    clear: () => {
-      body.innerHTML = '';
-      return [];
+    iamironman: {
+      voice: 'Authentication accepted, Mister Stark. Welcome back.',
+      text: 'Executive Authentication Accepted — Anthony Edward Stark.\n"And I... am... Iron Man."'
     }
   };
 
-  function executeCommand(cmdText) {
-    const raw = cmdText.trim();
-    if (!raw) return;
+  function appendMessage(sender, text, isUser) {
+    const wrap = document.createElement('div');
+    wrap.className = `msg ${isUser ? 'msg-user' : 'msg-ai'}`;
 
-    const echo = document.createElement('div');
-    echo.className = 'term-line cmd-echo';
-    echo.textContent = `stark@corp:~$ ${raw}`;
-    body.appendChild(echo);
+    const label = document.createElement('div');
+    label.className = 'msg-sender';
+    label.textContent = sender;
 
-    const cmd = raw.toLowerCase();
-    const responseLines = COMMANDS[cmd]
-      ? COMMANDS[cmd]()
-      : (() => {
-          speakJarvis('Command not recognized. Please consult the help directory.');
-          return [`Command not recognized: "${raw}". Type "help" for available commands.`];
-        })();
+    const bubble = document.createElement('div');
+    bubble.className = 'msg-bubble';
+    bubble.textContent = text;
 
-    responseLines.forEach((line) => {
-      const resp = document.createElement('div');
-      resp.className = 'term-line';
-      resp.textContent = line;
-      body.appendChild(resp);
-    });
+    wrap.appendChild(label);
+    wrap.appendChild(bubble);
+    feed.appendChild(wrap);
+    feed.scrollTop = feed.scrollHeight;
+  }
 
-    body.scrollTop = body.scrollHeight;
+  function runQuery(rawText, displayLabel) {
+    const cleaned = rawText.trim();
+    if (!cleaned) return;
+
+    const key = cleaned.toLowerCase();
+    if (key === 'clear') {
+      feed.innerHTML = '';
+      appendMessage('J.A.R.V.I.S.', 'Console cleared. How may I assist you?', false);
+      input.value = '';
+      return;
+    }
+
+    appendMessage('You', displayLabel || cleaned, true);
+
+    const match = RESPONSES[key];
+    if (match) {
+      speakJarvis(match.voice);
+      appendMessage('J.A.R.V.I.S.', match.text, false);
+    } else {
+      speakJarvis('Query not recognized. Try asking for status, suits, pepper, or help.');
+      appendMessage('J.A.R.V.I.S.', `I did not recognize "${cleaned}". Try typing "status", "suits", "pepper", or "help".`, false);
+    }
     input.value = '';
   }
 
-  input.addEventListener('keydown', (e) => {
-    if (e.key === 'Enter') executeCommand(input.value);
-  });
-
-  if (submitBtn) {
-    submitBtn.addEventListener('click', () => executeCommand(input.value));
+  if (form) {
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      runQuery(input.value);
+    });
   }
 
-  quickChips.forEach((chip) => {
-    chip.addEventListener('click', () => executeCommand(chip.dataset.cmd));
+  if (clearBtn) {
+    clearBtn.addEventListener('click', () => runQuery('clear'));
+  }
+
+  pills.forEach((pill) => {
+    pill.addEventListener('click', () => runQuery(pill.dataset.cmd, pill.textContent));
   });
 }
 
-// --- MODAL SYSTEM ---
+// --- MODAL ---
 function openModal(title, htmlContent) {
   const modal = document.getElementById('hudModal');
   const titleEl = document.getElementById('modalTitle');
   const bodyEl = document.getElementById('modalBody');
   if (!modal) return;
-
   titleEl.textContent = title;
   bodyEl.innerHTML = htmlContent;
   modal.classList.add('active');
@@ -470,7 +502,7 @@ function setupModal() {
   const openGrantModal = () => {
     openModal(
       'September Foundation Grant Portal',
-      '<p>Your proposal submission portal is ready. The September Foundation funds bold university and independent clean-energy research with zero bureaucracy.</p><p style="margin-top:12px;"><strong>Status:</strong> Accepting 2026 Q4 Applications — reviewed directly by Stark R&amp;D.</p>'
+      '<p>The September Foundation supports university researchers and independent innovators tackling clean energy, materials science, and medical prosthetics with zero bureaucratic barriers.</p><p style="margin-top:14px;"><strong>Status:</strong> Accepting 2026 Q4 Proposals — direct review by Stark R&amp;D.</p>'
     );
   };
 
@@ -488,8 +520,8 @@ function setupModal() {
 // --- AUDIO TOGGLE ---
 function setupAudioToggle() {
   const soundBtn = document.getElementById('soundToggle');
-  const soundIcon = document.getElementById('soundIcon');
-  const soundLabel = document.getElementById('soundLabel');
+  const onIcon = document.getElementById('soundOnIcon');
+  const offIcon = document.getElementById('soundOffIcon');
   const voiceBadge = document.getElementById('voiceStatusBadge');
 
   if (!soundBtn) return;
@@ -499,13 +531,14 @@ function setupAudioToggle() {
     if (!soundEnabled && 'speechSynthesis' in window) {
       window.speechSynthesis.cancel();
     }
-    if (soundIcon) soundIcon.textContent = soundEnabled ? '🔊' : '🔇';
-    if (soundLabel) soundLabel.textContent = soundEnabled ? 'Audio On' : 'Muted';
-    if (voiceBadge) voiceBadge.textContent = soundEnabled ? 'Voice Ready' : 'Voice Muted';
+    soundBtn.setAttribute('aria-pressed', String(soundEnabled));
+    if (onIcon) onIcon.hidden = !soundEnabled;
+    if (offIcon) offIcon.hidden = soundEnabled;
+    if (voiceBadge) voiceBadge.textContent = soundEnabled ? 'Voice Active' : 'Voice Muted';
   });
 }
 
-// --- MOBILE NAVIGATION DRAWER ---
+// --- MOBILE DRAWER ---
 function closeMobileDrawer() {
   const drawer = document.getElementById('mobileNavDrawer');
   const menuBtn = document.getElementById('mobileMenuBtn');
@@ -532,12 +565,10 @@ function setupMobileDrawer() {
   });
 
   if (closeBtn) closeBtn.addEventListener('click', closeMobileDrawer);
-
   drawer.addEventListener('click', (e) => {
     if (e.target === drawer) closeMobileDrawer();
   });
-
-  links.forEach((link) => link.addEventListener('click', closeMobileDrawer));
+  links.forEach((l) => l.addEventListener('click', closeMobileDrawer));
 
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {
@@ -547,13 +578,11 @@ function setupMobileDrawer() {
   });
 }
 
-// --- PWA SERVICE WORKER & INSTALL PROMPT ---
+// --- PWA ---
 function setupPWA() {
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', () => {
-      navigator.serviceWorker.register('./sw.js').catch(() => {
-        // Silent fallback if served from unsupported context
-      });
+      navigator.serviceWorker.register('./sw.js').catch(() => {});
     });
   }
 
@@ -561,7 +590,7 @@ function setupPWA() {
   const installBtn = document.getElementById('installAppBtn');
   const mobileInstallBtn = document.getElementById('mobileInstallBtn');
 
-  const showInstallButtons = (visible) => {
+  const toggleInstall = (visible) => {
     if (installBtn) installBtn.hidden = !visible;
     if (mobileInstallBtn) mobileInstallBtn.hidden = !visible;
   };
@@ -569,34 +598,33 @@ function setupPWA() {
   window.addEventListener('beforeinstallprompt', (e) => {
     e.preventDefault();
     deferredPrompt = e;
-    showInstallButtons(true);
+    toggleInstall(true);
   });
 
-  const triggerInstall = async () => {
+  const handleInstall = async () => {
     if (!deferredPrompt) return;
     deferredPrompt.prompt();
-    try {
-      await deferredPrompt.userChoice;
-    } catch (e) {}
+    try { await deferredPrompt.userChoice; } catch (e) {}
     deferredPrompt = null;
-    showInstallButtons(false);
+    toggleInstall(false);
     closeMobileDrawer();
   };
 
-  if (installBtn) installBtn.addEventListener('click', triggerInstall);
-  if (mobileInstallBtn) mobileInstallBtn.addEventListener('click', triggerInstall);
+  if (installBtn) installBtn.addEventListener('click', handleInstall);
+  if (mobileInstallBtn) mobileInstallBtn.addEventListener('click', handleInstall);
 
   window.addEventListener('appinstalled', () => {
     deferredPrompt = null;
-    showInstallButtons(false);
+    toggleInstall(false);
   });
 }
 
 // --- INIT ---
 document.addEventListener('DOMContentLoaded', () => {
   setupHeaderScroll();
+  setupScrollReveal();
   setupSuitSelector();
-  setupTerminal();
+  setupAssistant();
   setupModal();
   setupAudioToggle();
   setupMobileDrawer();

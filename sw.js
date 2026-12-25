@@ -1,8 +1,8 @@
 // ==========================================================================
-// STARK INDUSTRIES — PROGRESSIVE WEB APP SERVICE WORKER
+// STARK INDUSTRIES — PROGRESSIVE WEB APP SERVICE WORKER (v2)
 // ==========================================================================
 
-const CACHE_NAME = 'stark-industries-pwa-v1';
+const CACHE_NAME = 'stark-industries-pwa-v2';
 
 const CORE_ASSETS = [
   './',
@@ -11,10 +11,11 @@ const CORE_ASSETS = [
   './app.js',
   './manifest.json',
   './favicon.png',
-  './stark_logo.png',
   './hero_stark_tower.jpg',
-  './tony_stark.jpg',
-  './pepper_potts.jpg',
+  './assets/stark_logo.svg',
+  './assets/suit_mark3.jpg',
+  './assets/tony_stark.jpg',
+  './assets/pepper_potts.jpg',
   './icons/icon-192.png',
   './icons/icon-512.png',
   './icons/icon-maskable-512.png',
@@ -48,7 +49,6 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
-  // Network-first for HTML pages so updates show up promptly, fallback to cache offline
   if (request.mode === 'navigate' || request.headers.get('accept')?.includes('text/html')) {
     event.respondWith(
       fetch(request)
@@ -62,7 +62,6 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Cache-first with background refresh (stale-while-revalidate) for static assets & images
   event.respondWith(
     caches.match(request).then((cached) => {
       const networkFetch = fetch(request)
