@@ -1533,7 +1533,7 @@ button {
 }
 
 .footer-credit {
-  color: rgba(248, 250, 252, 0.78);
+  color: var(--obsidian-950);
 }
 
 /* --- MODAL --- */

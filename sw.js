@@ -2,7 +2,7 @@
 // STARK INDUSTRIES — PROGRESSIVE WEB APP SERVICE WORKER (v2)
 // ==========================================================================
 
-const CACHE_NAME = 'stark-industries-pwa-v2';
+const CACHE_NAME = 'stark-industries-pwa-v3';
 
 const CORE_ASSETS = [
   './',
