@@ -2,9 +2,16 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Stark Industries | Clean Energy, Aerospace & Advanced Technology</title>
   <meta name="description" content="Stark Industries is a global technology leader in zero-emission Arc Reactor energy, advanced aerospace propulsion, artificial intelligence, and nanotechnology." />
+  <meta name="theme-color" content="#0b1220" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Stark Industries" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
@@ -27,6 +34,10 @@
       </nav>
 
       <div class="header-actions">
+        <button class="icon-btn install-btn" id="installAppBtn" hidden title="Install Stark Industries App">
+          <span>⬇</span>
+          <span class="install-label">Install App</span>
+        </button>
         <button class="icon-btn sound-toggle" id="soundToggle" title="Toggle J.A.R.V.I.S. Audio" aria-label="Toggle J.A.R.V.I.S. Audio">
           <span class="sound-icon" id="soundIcon">🔊</span>
           <span class="sound-label" id="soundLabel">Audio On</span>
@@ -54,6 +65,7 @@
         <a href="#foundation" class="mobile-nav-link">Leadership &amp; Foundation</a>
       </nav>
       <div class="mobile-drawer-footer">
+        <button class="btn btn-outline-light btn-full" id="mobileInstallBtn" hidden>Install App</button>
         <button class="btn btn-primary btn-full" id="mobileGrantBtn">Apply for September Grant</button>
       </div>
     </div>

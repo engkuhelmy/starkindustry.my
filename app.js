@@ -547,6 +547,51 @@ function setupMobileDrawer() {
   });
 }
 
+// --- PWA SERVICE WORKER & INSTALL PROMPT ---
+function setupPWA() {
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./sw.js').catch(() => {
+        // Silent fallback if served from unsupported context
+      });
+    });
+  }
+
+  let deferredPrompt = null;
+  const installBtn = document.getElementById('installAppBtn');
+  const mobileInstallBtn = document.getElementById('mobileInstallBtn');
+
+  const showInstallButtons = (visible) => {
+    if (installBtn) installBtn.hidden = !visible;
+    if (mobileInstallBtn) mobileInstallBtn.hidden = !visible;
+  };
+
+  window.addEventListener('beforeinstallprompt', (e) => {
+    e.preventDefault();
+    deferredPrompt = e;
+    showInstallButtons(true);
+  });
+
+  const triggerInstall = async () => {
+    if (!deferredPrompt) return;
+    deferredPrompt.prompt();
+    try {
+      await deferredPrompt.userChoice;
+    } catch (e) {}
+    deferredPrompt = null;
+    showInstallButtons(false);
+    closeMobileDrawer();
+  };
+
+  if (installBtn) installBtn.addEventListener('click', triggerInstall);
+  if (mobileInstallBtn) mobileInstallBtn.addEventListener('click', triggerInstall);
+
+  window.addEventListener('appinstalled', () => {
+    deferredPrompt = null;
+    showInstallButtons(false);
+  });
+}
+
 // --- INIT ---
 document.addEventListener('DOMContentLoaded', () => {
   setupHeaderScroll();
@@ -555,4 +600,5 @@ document.addEventListener('DOMContentLoaded', () => {
   setupModal();
   setupAudioToggle();
   setupMobileDrawer();
+  setupPWA();
 });
